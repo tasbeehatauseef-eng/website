@@ -1,0 +1,86 @@
+body{
+    background-color: gray;
+}
+
+
+.abc{
+    width: 30%;
+    float: left;
+background-color: yellow;
+}
+
+
+
+.def{
+background-color: pink;
+width: 30%;
+float: left;
+
+}
+
+
+p{
+    clear: both;
+}
+
+
+a{
+background-color: aqua;
+    position: fixed;
+}
+
+
+
+
+
+
+
+
+
+
+/* .black{
+    z-index: -1;
+background-color: black;
+width: 50px;
+height: 50px;
+position: relative;
+bottom: 50px;
+
+}
+
+.white{
+
+background-color: white;
+width: 50px;
+height:50px;
+
+}
+img{
+position: relative;
+left: 80px;
+ } */
+
+
+/* ul>li{
+ 
+display: inline;
+width: 200px;
+padding: 20PX;
+position: relative;
+left: 60px;
+}
+
+ul{
+position: sticky;
+top: 0%;
+background-color: brown;
+
+}
+
+
+
+
+
+
+
+
